@@ -1,0 +1,2824 @@
+{
+  "106": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Poland",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Ekstraklasa",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T19:24:57.576713+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T19:24:57.576713+00:00"
+  },
+  "107": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Poland",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "I Liga",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T17:50:14.463992+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T17:50:14.463992+00:00"
+  },
+  "12": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "World",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "CAF Champions League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T19:02:21.506816+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "INTERNATIONAL",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T19:02:21.506816+00:00"
+  },
+  "120": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Denmark",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "1. Division",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T13:01:31.677723+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T13:01:31.677723+00:00"
+  },
+  "128": {
+    "category": "SENIOR",
+    "country": "Argentina",
+    "enabled": true,
+    "gender": "MEN",
+    "identity_status": "VERIFIED",
+    "name": "Liga Profesional Argentina",
+    "seasons": [
+      2026
+    ],
+    "source": "REPORTES3_ID_COUNTRY_NAME_REVIEWED",
+    "tier": "FIRST",
+    "verification": "R55_ARCHIVED_IDENTITY"
+  },
+  "129": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Argentina",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Primera Nacional",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-22T00:58:56.705489+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-22T00:58:56.705489+00:00"
+  },
+  "135": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Italy",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Serie A",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-21T17:18:50.530677+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-21T17:18:50.530677+00:00"
+  },
+  "136": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Italy",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Serie B",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T19:00:46.604926+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T19:00:46.604926+00:00"
+  },
+  "140": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Spain",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "La Liga",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T21:02:48.331331+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T21:02:48.331331+00:00"
+  },
+  "141": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Spain",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Segunda División",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T18:59:01.212819+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T18:59:01.212819+00:00"
+  },
+  "171": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "China",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": false,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "FA Cup",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": false,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T11:23:16.919134+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "NATIONAL_CUP",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T11:23:16.919134+00:00"
+  },
+  "172": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Bulgaria",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "First League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T11:23:15.802462+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T11:23:15.802462+00:00"
+  },
+  "173": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Bulgaria",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Second League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T12:00:43.851181+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T12:00:43.851181+00:00"
+  },
+  "186": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Algeria",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Ligue 1",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T17:46:09.435939+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T17:46:09.435939+00:00"
+  },
+  "200": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Morocco",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Botola Pro",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T21:26:36.529232+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T21:26:36.529232+00:00"
+  },
+  "201": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Morocco",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": false,
+        "lineups": false,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Botola 2",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": false,
+            "lineups": false,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-21T17:14:49.220954+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-21T17:14:49.220954+00:00"
+  },
+  "202": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Tunisia",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Ligue 1",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T13:01:32.277292+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T13:01:32.277292+00:00"
+  },
+  "204": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Turkey",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "1. Lig",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-21T17:04:27.021747+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-21T17:04:27.021747+00:00"
+  },
+  "219": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Austria",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "2. Liga",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T17:51:05.879015+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T17:51:05.879015+00:00"
+  },
+  "239": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Colombia",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Primera A",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-03T01:13:52.055481+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-03T01:13:52.055481+00:00"
+  },
+  "242": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Ecuador",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Liga Pro",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T19:05:10.282510+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T19:05:10.282510+00:00"
+  },
+  "252": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Paraguay",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Division Profesional - Clausura",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T00:28:54.024901+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T00:28:54.024901+00:00"
+  },
+  "253": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "USA",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Major League Soccer",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-03T01:13:50.113895+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-03T01:13:50.113895+00:00"
+  },
+  "262": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Mexico",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Liga MX",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T03:07:03.608991+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T03:07:03.608991+00:00"
+  },
+  "265": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Chile",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Primera División",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-22T00:58:55.119026+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-22T00:58:55.119026+00:00"
+  },
+  "266": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Chile",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Primera B",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-03T01:16:37.770964+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-03T01:16:37.770964+00:00"
+  },
+  "268": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Uruguay",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Primera División",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-03T23:07:38.162684+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-03T23:07:38.162684+00:00"
+  },
+  "281": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Peru",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Primera División",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T01:31:24.686212+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T01:31:24.686212+00:00"
+  },
+  "283": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Romania",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Liga I",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T12:32:43.099256+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T12:32:43.099256+00:00"
+  },
+  "284": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Romania",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Liga II",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T11:23:52.520514+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T11:23:52.520514+00:00"
+  },
+  "287": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Serbia",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Prva Liga",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T12:03:08.743974+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T12:03:08.743974+00:00"
+  },
+  "288": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "South-Africa",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Premier Soccer League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T17:48:37.416424+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T17:48:37.416424+00:00"
+  },
+  "305": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Qatar",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Stars League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-21T17:04:22.544286+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-21T17:04:22.544286+00:00"
+  },
+  "307": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Saudi-Arabia",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Pro League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T17:46:10.356186+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T17:46:10.356186+00:00"
+  },
+  "308": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Saudi-Arabia",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Division 1",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T12:01:56.786108+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T12:01:56.786108+00:00"
+  },
+  "322": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Jamaica",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Premier League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T21:26:37.406438+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T21:26:37.406438+00:00"
+  },
+  "323": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "India",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Indian Super League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T11:32:44.664420+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T11:32:44.664420+00:00"
+  },
+  "344": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Bolivia",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Primera División",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T01:31:46.160427+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T01:31:46.160427+00:00"
+  },
+  "39": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "England",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Premier League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T18:59:36.400177+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T18:59:36.400177+00:00"
+  },
+  "399": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Nigeria",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "NPFL",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2027": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-22T16:40:56.884566+00:00"
+      }
+    },
+    "seasons": [
+      2027
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-22T16:40:56.884566+00:00"
+  },
+  "40": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "England",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Championship",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T21:04:04.656349+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T21:04:04.656349+00:00"
+  },
+  "45": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "England",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": false,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "FA Cup",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": false,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T18:57:59.277184+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "NATIONAL_CUP",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T18:57:59.277184+00:00"
+  },
+  "494": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Greece",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Super League 2",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T11:23:55.106587+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T11:23:55.106587+00:00"
+  },
+  "585": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Uganda",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": false,
+      "predictions": true,
+      "standings": true,
+      "top_assists": false,
+      "top_cards": false,
+      "top_scorers": false
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Premier League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": false,
+          "predictions": true,
+          "standings": true,
+          "top_assists": false,
+          "top_cards": false,
+          "top_scorers": false
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-22T16:40:53.594826+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-22T16:40:53.594826+00:00"
+  },
+  "61": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "France",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Ligue 1",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-21T17:14:44.416991+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-21T17:14:44.416991+00:00"
+  },
+  "71": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Brazil",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Serie A",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-03T01:18:59.798531+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-03T01:18:59.798531+00:00"
+  },
+  "78": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Germany",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Bundesliga",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T18:59:00.298828+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T18:59:00.298828+00:00"
+  },
+  "79": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Germany",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "2. Bundesliga",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T17:48:38.017066+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T17:48:38.017066+00:00"
+  },
+  "88": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Netherlands",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": true,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Eredivisie",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": true,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T18:59:37.332403+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T18:59:37.332403+00:00"
+  },
+  "89": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Netherlands",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Eerste Divisie",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-11-21T17:11:38.722271+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-11-21T17:11:38.722271+00:00"
+  },
+  "94": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Portugal",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Primeira Liga",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-05T18:57:58.532071+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "FIRST",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-05T18:57:58.532071+00:00"
+  },
+  "95": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Portugal",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": true,
+        "statistics_players": true
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "Segunda Liga",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": true,
+            "statistics_players": true
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-04T18:19:57.470796+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-04T18:19:57.470796+00:00"
+  },
+  "99": {
+    "category": "SENIOR_POLICY_SCREENED",
+    "country": "Japan",
+    "coverage_declaration": {
+      "fixtures": {
+        "events": true,
+        "lineups": true,
+        "statistics_fixtures": false,
+        "statistics_players": false
+      },
+      "injuries": false,
+      "odds": true,
+      "players": true,
+      "predictions": true,
+      "standings": true,
+      "top_assists": true,
+      "top_cards": true,
+      "top_scorers": true
+    },
+    "enabled": true,
+    "gender": "MEN_POLICY_SCREENED",
+    "identity_status": "VERIFIED",
+    "name": "J2 League",
+    "policy_evidence": "ID_COUNTRY_NAME_SEASON_PROVIDER_TYPE_AND_EXCLUSION_SCREEN",
+    "provider_verifications": {
+      "2026": {
+        "coverage_declaration": {
+          "fixtures": {
+            "events": true,
+            "lineups": true,
+            "statistics_fixtures": false,
+            "statistics_players": false
+          },
+          "injuries": false,
+          "odds": true,
+          "players": true,
+          "predictions": true,
+          "standings": true,
+          "top_assists": true,
+          "top_cards": true,
+          "top_scorers": true
+        },
+        "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+        "verified_at": "2026-12-06T04:02:40.226978+00:00"
+      }
+    },
+    "seasons": [
+      2026
+    ],
+    "source": "API_FOOTBALL_LEAGUES_ID_VERIFIED",
+    "tier": "SECOND",
+    "verification": "PROVIDER_ID_NAME_COUNTRY_SEASON_TYPE_MATCH_NOT_FIXTURE_COVERAGE",
+    "verified_at": "2026-12-06T04:02:40.226978+00:00"
+  }
+}
