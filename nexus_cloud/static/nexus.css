@@ -1,0 +1,30 @@
+:root{color-scheme:dark;--ink:#e9eef5;--muted:#aebdcd;--gold:#edc783;--border:#344152;--blue:#122032;font-family:system-ui,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);background:radial-gradient(ellipse at 75% 0%,#152943 0%,#090f18 44rem)}
+.frame{width:min(100% - 2rem,65rem);margin-inline:auto}
+.bar{border-bottom:1px solid var(--border);background:#101925}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:4rem;gap:1rem}
+.nav strong,.category{letter-spacing:.1em;color:var(--gold);font-size:.8rem}
+a{color:var(--ink);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #90c8ff;outline-offset:3px}
+.hero{padding:clamp(2rem,6vw,4rem) 0 1rem}
+h1{margin:.35rem 0 1.1rem;font-size:clamp(2rem,6vw,4rem);font-weight:650;line-height:1.06;letter-spacing:-.04em}
+h2{margin:2rem 0 .65rem;font-size:1.25rem}
+.state{display:inline-flex;color:var(--gold);padding:.35rem .65rem;border-radius:.4rem;border:1px solid #68614d;font-weight:650}
+.state[data-tone="LIVE"]{color:#96e8bd;border-color:#43745c}
+.muted{color:var(--muted);font-size:.92rem;line-height:1.5}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem}
+.cards article,.matches li,.auth{padding:1.15rem;background:var(--blue);border:1px solid var(--border);border-radius:.75rem}
+.cards span{color:var(--muted);font-size:.85rem;display:block}
+.cards strong{display:block;margin-top:.5rem;font-size:2rem;font-variant-numeric:tabular-nums}
+.matches{display:grid;gap:.6rem;list-style:none;padding:0}
+.matches li{display:flex;flex-direction:column;gap:.35rem}
+.teams{font-weight:650}
+.auth{width:min(100%,31rem);margin:clamp(2rem,9vh,6rem) auto;padding:clamp(1.25rem,5vw,2.4rem)}
+.auth h1{font-size:clamp(1.75rem,7vw,3rem)}
+form,label,input,button{display:block;width:100%}
+input,button{margin-top:.65rem;padding:.8rem;border:1px solid var(--border);border-radius:.5rem;font:inherit}
+input{background:#0c1420;color:var(--ink);min-height:2.75rem}
+button{background:var(--gold);color:#201909;font-weight:650;cursor:pointer;min-height:2.75rem}
+.feedback{color:#ffc6a9}
+@media(max-width:620px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards article{padding:.85rem}}

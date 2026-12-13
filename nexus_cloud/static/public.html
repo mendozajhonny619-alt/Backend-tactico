@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JHONNY ELITE · NEXUS LIVE</title>
+<link rel="stylesheet" href="/public/nexus.css">
+<script defer src="/public/nexus.js"></script>
+<header class="bar"><div class="frame nav"><strong>JHONNY ELITE</strong><a href="/entrar">Centro de mando</a></div></header>
+<main class="frame">
+  <section class="hero">
+    <p class="category">NEXUS EXECUTIVE</p>
+    <h1>Monitor de partidos</h1>
+    <div class="state" id="state" role="status">Consultando estado…</div>
+    <p id="freshness" class="muted"></p>
+  </section>
+  <section class="cards" aria-label="Actividad del motor">
+    <article><span>Partidos analizados</span><strong id="evaluated">—</strong></article>
+    <article><span>GOLES</span><strong id="goles">—</strong></article>
+    <article><span>FT</span><strong id="ft">—</strong></article>
+    <article><span>CÓRNERS</span><strong id="corners">—</strong></article>
+  </section>
+  <p class="muted">GOLES, FT y CÓRNERS muestran candidaturas de investigación en SHADOW, no señales oficiales.</p>
+  <section id="fixtures" hidden>
+    <h2>Partidos observados</h2>
+    <ul class="matches" id="matches"></ul>
+  </section>
+</main>
+</html>
