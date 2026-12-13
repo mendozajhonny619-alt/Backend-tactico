@@ -1,0 +1,12 @@
+/* Integrates Recovery with the existing visual system, without changing wallpapers. */
+#recovery-v31 .vi-card{margin-top:12px}
+#recovery-v31 .rp-status{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:13px;color:#bdd5e6;font-size:12px}
+#recovery-v31 .rp-grid{margin-bottom:0}
+#recovery-v31 .rp-note{font-size:12px;line-height:1.6;color:#c0d9e8;margin:12px 0 0;overflow-wrap:anywhere}
+#recovery-v31 .rp-counts{margin:0;display:grid;gap:0}
+#recovery-v31 .rp-counts>div{display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid rgba(98,173,217,.2);padding:9px 0;align-items:baseline}
+#recovery-v31 .rp-counts dt{color:#c7e2f2;font-size:13px}
+#recovery-v31 .rp-counts dd{margin:0;white-space:nowrap;color:#fff;font-weight:700;font-variant-numeric:tabular-nums}
+#recovery-v31 h3{font-size:14px;margin:20px 0 8px}
+#recovery-v31 .rp-tech{display:inline-block;margin-top:13px;color:#bceaff;text-decoration:underline}
+@media(max-width:430px){#recovery-v31 .rp-grid{grid-template-columns:1fr 1fr}#recovery-v31 .vi-summary{padding:12px}#recovery-v31 .vi-summary strong{font-size:23px}}
